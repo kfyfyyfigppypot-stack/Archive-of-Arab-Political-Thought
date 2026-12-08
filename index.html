@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+   <link rel="shortcut icon" href="./GRGGRHJBG.png" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أرشيف الفكر السياسي العربي | موسوعة المواقف والسجالات</title>
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل خطوط عربية كلاسيكية وعصرية (Amiri و Tajawal) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                        serif: ['Amiri', 'serif'],
+                    },
+                    colors: {
+                        obsidian: '#09090B',
+                        carbon: '#111115',
+                        surface: '#18181F',
+                        surfaceHover: '#22222C',
+                        inkLight: '#F4F4F6',
+                        crimson: '#E11D48',
+                        crimsonSoft: '#FB7185',
+                        amberGlow: '#F59E0B',
+                        emeraldGlow: '#10B981',
+                        skyGlow: '#38BDF8',
+                        violetGlow: '#A78BFA'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #09090B;
+            color: #F4F4F6;
+            font-family: 'Tajawal', sans-serif;
+            overflow-x: hidden;
+            background-image: radial-gradient(circle at 50% 0%, rgba(225, 29, 72, 0.08) 0%, transparent 55%),
+                              radial-gradient(circle at 85% 20%, rgba(245, 158, 11, 0.05) 0%, transparent 45%);
+        }
+        .font-amiri {
+            font-family: 'Amiri', serif;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111115;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2E2E3A;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #E11D48;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .card-hover {
+            transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.25s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            border-color: rgba(225, 29, 72, 0.45);
+            box-shadow: 0 16px 32px -10px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(225, 29, 72, 0.15);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.98); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 0.2s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-crimson selection:text-white">
+
+    <!-- الشريط العلوي (Header) -->
+    <header class="bg-carbon/90 border-b border-zinc-800/90 sticky top-0 z-30 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-crimson to-rose-900 text-white flex items-center justify-center shadow-lg shadow-crimson/20 border border-rose-500/30 shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="font-amiri text-xl sm:text-2xl font-bold text-inkLight leading-tight">أرشيف الفكر السياسي العربي</h1>
+                    <p class="text-xs text-zinc-400 hidden sm:block">توثيق مواقف وسجالات المثقفين العرب تجاه الصراعات المعاصرة</p>
+                </div>
+            </div>
+
+            <!-- أزرار التحكم والوصول -->
+            <div class="flex items-center gap-2 flex-wrap">
+                <button onclick="openContactModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-surface border border-zinc-700/80 text-inkLight hover:border-amberGlow hover:text-amberGlow transition-all text-xs sm:text-sm font-bold">
+                    <svg class="w-4 h-4 text-amberGlow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
+                    </svg>
+                    <span>تواصل مع المطور</span>
+                </button>
+
+                <button onclick="openAuthModal('articles')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-surface border border-zinc-700/80 text-inkLight hover:border-emeraldGlow hover:text-emeraldGlow transition-all text-xs sm:text-sm font-bold">
+                    <svg class="w-4 h-4 text-emeraldGlow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                    </svg>
+                    <span>مقالات المطور</span>
+                </button>
+
+                <button onclick="openAuthModal('admin')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-surface border border-zinc-700/80 text-inkLight hover:border-skyGlow hover:text-skyGlow transition-all text-xs sm:text-sm font-bold">
+                    <svg class="w-4 h-4 text-skyGlow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                    <span>لوحة المطور</span>
+                </button>
+
+                <button id="openCompareBtn" onclick="openCompareModal()" class="relative inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-surface border border-zinc-700/80 text-inkLight hover:border-crimson hover:bg-surfaceHover transition-all text-xs sm:text-sm font-bold shadow-sm">
+                    <svg class="w-4 h-4 text-crimsonSoft" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                    </svg>
+                    <span>مقارنة المواقف</span>
+                    <span id="compareCountBadge" class="inline-flex items-center justify-center w-5 h-5 text-xs font-bold rounded-full bg-crimson text-white shadow-sm shadow-crimson/40">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- القسم الافتتاحي (Hero Section) -->
+    <section class="relative bg-gradient-to-b from-carbon via-obsidian to-obsidian border-b border-zinc-800/80 pt-9 pb-11 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-amber-500/10 text-amberGlow text-xs font-bold tracking-wide mb-3.5 border border-amber-500/25">
+                موسوعة التوثيق الفكري والتاريخي • 1967 – 2003
+            </span>
+            <h2 class="font-amiri text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 leading-snug">
+                كيف قرأ المفكرون والأدباء العرب <span class="text-crimsonSoft underline decoration-amberGlow/60 decoration-2 underline-offset-8">صراعاتهم الكبرى؟</span>
+            </h2>
+            <p class="text-zinc-400 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed mb-8">
+                من زلزال 1967 وعبور أكتوبر 1973، مروراً بحروب الخليج وغزو الكويت، وصولاً إلى احتلال العراق 2003؛ استكشف المواقف المعاصرة للأحداث، وتحولات التيارات القومية واليسارية والليبرالية والإسلامية.
+            </p>
+
+            <!-- شريط إحصائيات سريع -->
+            <div class="grid grid-cols-3 gap-3 sm:gap-6 max-w-2xl mx-auto bg-surface/80 backdrop-blur-md rounded-2xl p-4 border border-zinc-800 shadow-lg">
+                <div class="text-center border-l border-zinc-800">
+                    <div id="statConflicts" class="font-amiri text-2xl sm:text-3xl font-bold text-crimsonSoft">6</div>
+                    <div class="text-xs sm:text-sm text-zinc-400 font-medium">صراعات كبرى</div>
+                </div>
+                <div class="text-center border-l border-zinc-800">
+                    <div id="statThinkers" class="font-amiri text-2xl sm:text-3xl font-bold text-white">29</div>
+                    <div class="text-xs sm:text-sm text-zinc-400 font-medium">موقفاً فكرياً موثقاً</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-amiri text-2xl sm:text-3xl font-bold text-amberGlow">4</div>
+                    <div class="text-xs sm:text-sm text-zinc-400 font-medium">تيارات أيديولوجية</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- إعلان اختياري غير منبثق لتجنب إزعاج الزائر -->
+    <aside class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-5">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 rounded-2xl border border-zinc-800 bg-surface/70 px-4 py-3">
+            <div class="flex items-center gap-3 text-center sm:text-right">
+                <span class="rounded-md bg-amber-500/10 px-2 py-1 text-[10px] font-bold text-amberGlow border border-amber-500/20">إعلان</span>
+                <p class="text-sm text-zinc-300">ادعم استمرار الموقع عبر زيارة الإعلان.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2">
+                <a href="https://uplcm.com/4/11156897" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center rounded-xl bg-amber-500/10 px-4 py-2 text-sm font-bold text-amberGlow transition-colors hover:bg-amber-500/20">
+                    الإعلان الأول
+                </a>
+                <a href="https://uplcm.com/4/11156223" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center rounded-xl bg-amber-500/10 px-4 py-2 text-sm font-bold text-amberGlow transition-colors hover:bg-amber-500/20">
+                    الإعلان الثاني
+                </a>
+                <a href="https://uplcm.com/4/11156899" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center rounded-xl bg-amber-500/10 px-4 py-2 text-sm font-bold text-amberGlow transition-colors hover:bg-amber-500/20">
+                    الإعلان الثالث
+                </a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- قسم التصفية والبحث التفاعلي -->
+    <section class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-6 pb-2">
+        <div class="bg-surface/90 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-zinc-800/90 shadow-xl space-y-4">
+            
+            <!-- الصف الأول: البحث وفلتر التيار الفكري -->
+            <div class="flex flex-col md:flex-row gap-3 justify-between items-stretch md:items-center">
+                <!-- مربع البحث -->
+                <div class="relative flex-1">
+                    <input type="text" id="searchInput" oninput="applyFilters()" placeholder="ابحث باسم المفكر (مثل: الجابري، مصطفى محمود، جمال حمدان، المسيري) أو كتاب..." 
+                        class="w-full pl-10 pr-10 py-2.5 rounded-xl bg-carbon border border-zinc-700/90 text-inkLight placeholder-zinc-500 focus:outline-none focus:border-crimson focus:ring-2 focus:ring-crimson/25 text-sm transition-all">
+                    <svg class="w-5 h-5 text-zinc-500 absolute right-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                    <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute left-3 top-2.5 text-zinc-400 hover:text-crimsonSoft text-xs font-bold">مسح</button>
+                </div>
+
+                <!-- فلتر التيار الفكري -->
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 md:pb-0">
+                    <span class="text-xs font-bold text-zinc-400 whitespace-nowrap ml-1">التيار الفكري:</span>
+                    <select id="ideologyFilter" onchange="applyFilters()" class="px-3.5 py-2.5 rounded-xl bg-carbon border border-zinc-700/90 text-sm font-medium text-inkLight focus:outline-none focus:border-crimson cursor-pointer">
+                        <option value="all">جميع التيارات الفكرية</option>
+                        <option value="قومي">التيار القومي العروبي</option>
+                        <option value="يساري">التيار اليساري والعلماني</option>
+                        <option value="ليبرالي">التيار الليبرالي والواقعي</option>
+                        <option value="إسلامي">التيار الإسلامي</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- الصف الثاني: أزرار اختيار الصراع الزمني -->
+            <div class="pt-3 border-t border-zinc-800/80">
+                <div class="text-xs font-bold text-zinc-400 mb-2.5 flex items-center justify-between">
+                    <span>اختر الصراع أو المحطة التاريخية:</span>
+                    <span id="resultsCounter" class="text-crimsonSoft font-bold">عرض 29 موقفاً</span>
+                </div>
+                <div id="conflictTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                    <!-- يتم توليد الأزرار ديناميكياً عبر JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بانر السياق التاريخي للصراع المختار -->
+    <section id="contextBannerSection" class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 mt-4 hidden">
+        <div class="bg-gradient-to-l from-amber-500/10 via-surface to-carbon rounded-2xl p-5 border border-amber-500/25 shadow-lg flex flex-col md:flex-row gap-4 items-start md:items-center justify-between">
+            <div class="space-y-1.5 max-w-4xl">
+                <div class="flex items-center gap-2">
+                    <span id="bannerYearBadge" class="px-2.5 py-0.5 rounded-md bg-crimson text-white text-xs font-bold">1973</span>
+                    <h3 id="bannerTitle" class="font-amiri text-xl font-bold text-white">حرب أكتوبر / تشرين 1973</h3>
+                </div>
+                <p id="bannerSummary" class="text-sm text-zinc-300 leading-relaxed"></p>
+                <p id="bannerDivide" class="text-xs text-amberGlow font-bold pt-1"></p>
+            </div>
+            <button onclick="selectConflict('all')" class="shrink-0 px-3.5 py-2 rounded-xl bg-surface border border-zinc-700 text-xs font-bold text-zinc-300 hover:text-white hover:border-crimson transition-colors">
+                عرض كل الصراعات
+            </button>
+        </div>
+    </section>
+
+    <!-- شبكة بطاقات المفكرين (Thinkers Grid) -->
+    <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 flex-1">
+        <div id="thinkersGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- يتم توليد البطاقات ديناميكياً عبر JS -->
+        </div>
+
+        <!-- حالة عدم وجود نتائج -->
+        <div id="emptyState" class="hidden text-center py-16 bg-surface rounded-2xl border border-zinc-800 my-4">
+            <div class="w-16 h-16 rounded-full bg-carbon border border-zinc-800 text-zinc-500 flex items-center justify-center mx-auto mb-4">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+            </div>
+            <h3 class="font-amiri text-2xl font-bold text-white mb-2">لم يتم العثور على نتائج مطابقة</h3>
+            <p class="text-zinc-400 text-sm mb-5">جرب تغيير كلمات البحث أو إعادة ضبط الفلاتر لعرض جميع الآراء الفكرية.</p>
+            <button onclick="resetAllFilters()" class="px-5 py-2.5 rounded-xl bg-crimson text-white text-sm font-bold hover:bg-rose-600 transition-colors shadow-lg shadow-crimson/25">
+                إعادة ضبط جميع الفلاتر
+            </button>
+        </div>
+
+        <!-- قسم مقالات المطور (يظهر بعد إدخال كلمة السر 3092004) -->
+        <section id="developerArticlesSection" class="hidden mt-10 bg-surface/95 rounded-2xl border border-emerald-500/35 p-6 shadow-2xl animate-fadeIn">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-zinc-800">
+                <div>
+                    <span class="inline-block px-2.5 py-0.5 rounded-md bg-emerald-500/15 text-emeraldGlow border border-emerald-500/30 text-xs font-bold mb-1">
+                        قسم خاص محمي • قاعدة بيانات Firebase
+                    </span>
+                    <h3 class="font-amiri text-2xl sm:text-3xl font-bold text-white">مقالات المطور — AHMED WAEL SAAD</h3>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="openAuthModal('admin')" class="px-3.5 py-2 rounded-xl bg-carbon border border-zinc-700 text-xs font-bold text-skyGlow hover:border-skyGlow transition-colors">
+                        إضافة / إدارة المقالات
+                    </button>
+                    <button onclick="closeArticlesSection()" class="px-3.5 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-xs font-bold text-zinc-200 transition-colors">
+                        إغلاق القسم
+                    </button>
+                </div>
+            </div>
+            <div id="articlesListContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <p class="text-zinc-400 text-sm">جاري تحميل المقالات من قاعدة البيانات...</p>
+            </div>
+        </section>
+
+        <!-- قسم لوحة المطور (يظهر بعد إدخال كلمة السر 3092004) -->
+        <section id="developerDashboardSection" class="hidden mt-10 bg-surface/95 rounded-2xl border border-sky-500/35 p-6 shadow-2xl animate-fadeIn space-y-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-zinc-800">
+                <div>
+                    <span class="inline-block px-2.5 py-0.5 rounded-md bg-sky-500/15 text-skyGlow border border-sky-500/30 text-xs font-bold mb-1">
+                        لوحة تحكم المطور • AHMED WAEL SAAD
+                    </span>
+                    <h3 class="font-amiri text-2xl sm:text-3xl font-bold text-white">لوحة المطور — الرسائل والمقالات</h3>
+                </div>
+                <button onclick="closeDashboardSection()" class="px-3.5 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-xs font-bold text-zinc-200 transition-colors">
+                    إغلاق اللوحة
+                </button>
+            </div>
+
+            <!-- 1. صندوق رسائل المستخدمين والرد عليها -->
+            <div class="space-y-4">
+                <h4 class="font-amiri text-xl font-bold text-amberGlow flex items-center gap-2">
+                    <span>رسائل الزوار والرد عليها</span>
+                </h4>
+                <div id="adminMessagesList" class="space-y-3">
+                    <p class="text-zinc-400 text-sm">جاري تحميل الرسائل من قاعدة البيانات...</p>
+                </div>
+            </div>
+
+            <!-- 2. نشر مقال جديد في قسم مقالات المطور -->
+            <div class="pt-6 border-t border-zinc-800 space-y-4">
+                <h4 class="font-amiri text-xl font-bold text-emeraldGlow">نشر مقال جديد في قسم "مقالات المطور"</h4>
+                <form onsubmit="publishDeveloperArticle(event)" class="bg-carbon p-5 rounded-2xl border border-zinc-800 space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-zinc-300 mb-1.5">عنوان المقال</label>
+                        <input type="text" id="articleTitleInput" required placeholder="اكتب عنوان المقال..."
+                            class="w-full px-4 py-2.5 rounded-xl bg-surface border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-emeraldGlow text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-zinc-300 mb-1.5">تصنيف أو وسم المقال</label>
+                        <input type="text" id="articleTagInput" placeholder="مثال: تحليل سياسي، قراءة تاريخية..."
+                            class="w-full px-4 py-2.5 rounded-xl bg-surface border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-emeraldGlow text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-zinc-300 mb-1.5">نص المقال</label>
+                        <textarea id="articleBodyInput" rows="5" required placeholder="اكتب محتوى المقال هنا..."
+                            class="w-full px-4 py-2.5 rounded-xl bg-surface border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-emeraldGlow text-sm leading-relaxed"></textarea>
+                    </div>
+                    <button type="submit" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-bold transition-colors shadow-lg shadow-emerald-950/50">
+                        نشر المقال في قاعدة البيانات
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- زر واتساب عائم للمطور AHMED WAEL SAAD -->
+    <a href="https://wa.me/201067579526" target="_blank" rel="noopener noreferrer" title="تواصل مع المطور AHMED WAEL SAAD عبر واتساب"
+        class="fixed bottom-5 left-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm shadow-2xl shadow-emerald-950/80 border border-emerald-400/40 transition-all hover:scale-105">
+        <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.763.457 3.484 1.328 5.008l-1.414 5.164 5.297-1.391c1.469.805 3.125 1.219 4.758 1.219 5.516 0 9.969-4.453 9.969-9.969s-4.453-10.164-9.969-10.164zm5.828 14.133c-.242.68-1.406 1.305-1.93 1.383-.492.078-1.125.109-1.813-.109-.414-.133-.953-.313-1.641-.609-2.891-1.25-4.781-4.172-4.922-4.367-.141-.195-1.172-1.555-1.172-2.969 0-1.414.742-2.109 1.008-2.398.266-.289.578-.359.773-.359.195 0 .391.008.563.016.18.008.422-.07.664.508.242.578.828 2.016.898 2.164.078.148.125.32.023.516-.094.195-.141.32-.281.492-.141.172-.297.383-.422.516-.141.148-.289.313-.125.609.164.297.734 1.211 1.578 1.961 1.086.969 2 1.266 2.297 1.406.297.141.469.117.641-.07.172-.188.742-.867.938-1.164.195-.297.391-.25.664-.148.273.102 1.734.82 2.031.969.297.148.492.219.563.344.078.125.078.719-.164 1.398z"/>
+        </svg>
+        <span class="hidden sm:inline">AHMED WAEL SAAD</span>
+        <span class="sm:hidden">واتساب</span>
+    </a>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-carbon border-t border-zinc-800/90 py-8 px-4 sm:px-6 lg:px-8 mt-12">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-right">
+            <div>
+                <h4 class="font-amiri text-lg font-bold text-white">أرشيف الفكر السياسي العربي</h4>
+                <p class="text-xs text-zinc-400 mt-1">المطور: <span class="text-crimsonSoft font-bold">AHMED WAEL SAAD</span> • واتساب: <span class="text-emeraldGlow font-bold" dir="ltr">+201067579526</span></p>
+            </div>
+            <div class="text-xs text-zinc-500">
+                المصادر المرجعية: مجلة المستقبل العربي • مؤسسة الدراسات الفلسطينية • مؤلفات المفكرين المذكورين
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة قراءة التفاصيل الكاملة للمفكر (Detail Modal) -->
+    <div id="detailModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-surface rounded-2xl max-w-2xl w-full border border-zinc-700/90 shadow-2xl overflow-hidden my-auto animate-fadeIn">
+            <div class="bg-carbon px-6 py-4 border-b border-zinc-800 flex items-center justify-between">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span id="modalConflictBadge" class="px-2.5 py-1 rounded-lg bg-crimson/15 text-crimsonSoft border border-crimson/30 text-xs font-bold"></span>
+                    <span id="modalIdeologyBadge" class="px-2.5 py-1 rounded-lg text-xs font-bold"></span>
+                </div>
+                <button onclick="closeDetailModal()" class="p-1.5 rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="p-6 space-y-5 max-h-[75vh] overflow-y-auto">
+                <div>
+                    <div class="flex items-baseline justify-between flex-wrap gap-2">
+                        <h3 id="modalThinkerName" class="font-amiri text-2xl sm:text-3xl font-bold text-white"></h3>
+                        <span id="modalThinkerMeta" class="text-xs font-medium text-zinc-400"></span>
+                    </div>
+                    <p id="modalCoreStance" class="mt-2.5 text-sm font-bold text-crimsonSoft bg-crimson/10 px-3.5 py-2.5 rounded-xl border border-crimson/25"></p>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold text-zinc-400 uppercase tracking-wider mb-2">التحليل السياسي والفكري تجاه الصراع</h4>
+                    <p id="modalFullAnalysis" class="text-zinc-300 text-sm sm:text-base leading-relaxed"></p>
+                </div>
+
+                <div class="bg-carbon p-4 rounded-xl border-r-4 border-amberGlow shadow-inner">
+                    <div class="text-xs font-bold text-amberGlow mb-1.5 flex items-center gap-1.5">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                        <span>نص موثق / اقتباس من أدبيات المرحلة</span>
+                    </div>
+                    <blockquote id="modalQuote" class="font-amiri text-lg sm:text-xl text-zinc-100 italic leading-relaxed"></blockquote>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-zinc-800 text-xs text-zinc-400">
+                    <div>
+                        <span class="font-bold text-zinc-200">المرجع الأساسي: </span>
+                        <span id="modalReference"></span>
+                    </div>
+                    <button id="modalCopyBtn" onclick="copyCurrentQuote()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 font-bold transition-colors border border-zinc-700">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        <span id="copyBtnText">نسخ الاقتباس</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة مقارنة المواقف الفكرية (Comparison Modal) -->
+    <div id="compareModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-surface rounded-2xl max-w-5xl w-full border border-zinc-700/90 shadow-2xl overflow-hidden my-auto animate-fadeIn">
+            <div class="bg-carbon px-6 py-4 border-b border-zinc-800 flex items-center justify-between">
+                <div>
+                    <h3 class="font-amiri text-2xl font-bold text-white">مقارنة المواقف الفكرية</h3>
+                    <p class="text-xs text-zinc-400">قارن بين رؤى المفكرين وتوجهاتهم تجاه الصراعات (حتى 3 مفكرين)</p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="clearCompare()" class="px-3 py-1.5 rounded-lg text-xs font-bold text-crimsonSoft hover:bg-crimson/15 transition-colors">إفراغ القائمة</button>
+                    <button onclick="closeCompareModal()" class="p-1.5 rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="compareContent" class="p-6 max-h-[78vh] overflow-y-auto"></div>
+        </div>
+    </div>
+
+    <!-- نافذة تواصل مع المطور وعرض الردود (Contact Modal) -->
+    <div id="contactModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-surface rounded-2xl max-w-2xl w-full border border-zinc-700/90 shadow-2xl overflow-hidden my-auto animate-fadeIn">
+            <div class="bg-carbon px-6 py-4 border-b border-zinc-800 flex items-center justify-between">
+                <div>
+                    <h3 class="font-amiri text-2xl font-bold text-white">تواصل مع المطور — AHMED WAEL SAAD</h3>
+                    <p class="text-xs text-zinc-400">أرسل رسالتك مباشرة إلى قاعدة البيانات أو تواصل عبر واتساب (+201067579526)</p>
+                </div>
+                <button onclick="closeContactModal()" class="p-1.5 rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <div class="p-6 space-y-6 max-h-[80vh] overflow-y-auto">
+                <form onsubmit="sendMessageToDeveloper(event)" class="space-y-4 bg-carbon p-4 rounded-2xl border border-zinc-800">
+                    <div>
+                        <label class="block text-xs font-bold text-zinc-300 mb-1.5">الاسم</label>
+                        <input type="text" id="senderNameInput" required placeholder="اكتب اسمك..."
+                            class="w-full px-4 py-2.5 rounded-xl bg-surface border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-amberGlow text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-zinc-300 mb-1.5">رسالتك إلى المطور</label>
+                        <textarea id="senderMessageInput" rows="3" required placeholder="اكتب رسالتك أو استفسارك هنا..."
+                            class="w-full px-4 py-2.5 rounded-xl bg-surface border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-amberGlow text-sm leading-relaxed"></textarea>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <button type="submit" class="px-5 py-2.5 rounded-xl bg-crimson hover:bg-rose-600 text-white text-xs sm:text-sm font-bold transition-colors shadow-lg shadow-crimson/25">
+                            إرسال الرسالة
+                        </button>
+                        <a href="https://wa.me/201067579526" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 text-emeraldGlow border border-emerald-500/30 text-xs font-bold transition-colors">
+                            <span>مراسلة مباشرة عبر واتساب</span>
+                        </a>
+                    </div>
+                </form>
+
+                <!-- سجل الرسائل وردود المطور -->
+                <div class="space-y-3">
+                    <h4 class="text-xs font-bold text-zinc-400 uppercase tracking-wider">سجل الرسائل وردود المطور</h4>
+                    <div id="publicMessagesFeed" class="space-y-2.5">
+                        <p class="text-xs text-zinc-500">جاري تحميل الرسائل...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة كلمة السر (3092004) للوحة المطور ومقالات المطور -->
+    <div id="authModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-surface rounded-2xl max-w-md w-full border border-zinc-700/90 shadow-2xl overflow-hidden animate-fadeIn">
+            <div class="bg-carbon px-6 py-4 border-b border-zinc-800 flex items-center justify-between">
+                <h3 id="authModalTitle" class="font-amiri text-xl font-bold text-white">تسجيل الدخول</h3>
+                <button onclick="closeAuthModal()" class="p-1.5 rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <form onsubmit="verifyDeveloperPassword(event)" class="p-6 space-y-4">
+                <p class="text-xs text-zinc-400 leading-relaxed">أدخل كلمة السر الخاصة بالمطور للوصول إلى هذا القسم.</p>
+                <div>
+                    <label class="block text-xs font-bold text-zinc-300 mb-1.5">كلمة السر</label>
+                    <input type="password" id="devPasswordInput" required placeholder="••••••••"
+                        class="w-full px-4 py-2.5 rounded-xl bg-carbon border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-crimson text-sm">
+                </div>
+                <button type="submit" class="w-full py-2.5 rounded-xl bg-crimson hover:bg-rose-600 text-white text-sm font-bold transition-colors shadow-lg shadow-crimson/25">
+                    دخول
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- رسالة تنبيه مخصصة (Toast Notification) -->
+    <div id="toastMsg" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden bg-surface text-white px-4 py-2.5 rounded-xl shadow-2xl text-xs sm:text-sm font-bold border border-crimson/50 transition-all">
+    </div>
+
+    <!-- Firebase SDK + منطق التطبيق -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics.js";
+        import {
+            getFirestore, collection, addDoc, updateDoc, deleteDoc, doc,
+            onSnapshot, query, orderBy, serverTimestamp
+        } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyB7sMM9QTc-K3afw5SyVzLPRhpCWDH7AL0",
+            authDomain: "ewe3ee2e2e2e2e2e.firebaseapp.com",
+            projectId: "ewe3ee2e2e2e2e2e",
+            storageBucket: "ewe3ee2e2e2e2e2e.firebasestorage.app",
+            messagingSenderId: "632950587065",
+            appId: "1:632950587065:web:d3d906c36b17bf48c06568",
+            measurementId: "G-BD6X1ZKT56"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        try { getAnalytics(app); } catch (_) {}
+        const db = getFirestore(app);
+
+        const DEV_PASSCODE = "3092004";
+        let pendingAuthTarget = null;
+        let articlesUnsub = null;
+        let messagesUnsub = null;
+
+        // ==========================================
+        // 1. قاعدة البيانات التاريخية والفكرية
+        // ==========================================
+        const CONFLICTS_META = [
+            { id: 'all', label: 'جميع الصراعات', year: '1967–2003', summary: '', divide: '' },
+            {
+                id: 'october1973', label: 'حرب أكتوبر 1973', year: '1973',
+                summary: 'حرب التحريك التي شنتها مصر وسوريا لاستعادة الأراضي المحتلة عام 1967، وكسرت حاجز الخوف ونظرية الأمن الإسرائيلي، قبل أن تفتح الباب أمام مسارات تسوية سياسية أثارت جدلاً واسعاً.',
+                divide: 'محور السجال الفكري: الترحيب بكسر الجمود العسكري مقابل الخلاف الحاد حول استثمار النصر سياسياً واتفاقية كامب ديفيد.'
+            },
+            {
+                id: 'gulf2_1990', label: 'حرب الخليج الثانية (الكويت)', year: '1990–1991',
+                summary: 'الغزو العراقي للكويت في أغسطس 1990 وما تبعه من تحالف دولي بقيادة الولايات المتحدة لإخراج القوات العراقية وتدمير البنية التحتية للعراق.',
+                divide: 'محور السجال الفكري: "الزلزال الفكري العربي" — الانقسام بين رفض الغزو والاحتكام للشرعية الدولية، وبين رفض التدخل العسكري الأجنبي ونقد الاستبداد العربي.'
+            },
+            {
+                id: 'iraq2003', label: 'غزو العراق 2003', year: '2003',
+                summary: 'الاجتياح الأمريكي البريطاني للعراق وإسقاط نظام صدام حسين دون تفويض أممي، وما نتج عنه من تفكيك للدولة العراقية وصعود الصراعات الطائفية.',
+                divide: 'محور السجال الفكري: إجماع شبه عام على رفض الاحتلال الأمريكي ومشروع "الشرق الأوسط الجديد"، مقابل أقلية ليبرالية معارضة رأت فيه خلاصاً من الديكتاتورية.'
+            },
+            {
+                id: 'gulf1_1980', label: 'حرب الخليج الأولى (إيران-العراق)', year: '1980–1988',
+                summary: 'حرب استنزاف طاحنة استمرت ثماني سنوات بين العراق وإيران عقب الثورة الإسلامية الإيرانية، وألقت بظلالها الثقيلة على الأمن القومي والاقتصاد العربي.',
+                divide: 'محور السجال الفكري: الانقسام بين الدفاع عن "البوابة الشرقية" للأمة العربية، وبين التحذير من استنزاف الطاقات في حرب تخدم القوى الدولية.'
+            },
+            {
+                id: 'naksa1967', label: 'نكسة يونيو 1967', year: '1967',
+                summary: 'الهزيمة العسكرية السريعة للجيوش العربية واحتلال سيناء والضفة الغربية والقدس والجولان، والتي شكلت صدمة حضارية وفكرية عميقة للمشروع القومي.',
+                divide: 'محور السجال الفكري: انطلاق تيار "النقد الذاتي" ومراجعة البنية الفكرية والاجتماعية العربية وأسباب التخلف الحضاري.'
+            },
+            {
+                id: 'lebanon1975', label: 'الحرب الأهلية اللبنانية', year: '1975–1990',
+                summary: 'صراع داخلي وإقليمي معقد على الأراضي اللبنانية تداخلت فيه الانقسامات الطائفية مع الوجود الفلسطيني والاجتياح الإسرائيلي لبيروت عام 1982.',
+                divide: 'محور السجال الفكري: جدلية المقاومة والسيادة، ونقد الطائفية السياسية والدفاع عن الديمقراطية وحرية بيروت الثقافية.'
+            }
+        ];
+
+        const THINKERS_DATA = [
+            {
+                id: 'heikal_1973', name: 'محمد حسنين هيكل', country: 'مصر', years: '1923–2016',
+                conflictId: 'october1973', conflictName: 'حرب أكتوبر 1973', year: '1973',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'إشادة بكسر نظرية الأمن الإسرائيلي، ونقد حاد لإدارة ما بعد الحرب والتسوية المنفردة.',
+                analysis: 'رأى هيكل أن حرب أكتوبر مثلت ذروة التنسيق العربي واستخدام سلاح النفط، وأنها حطمت أسطورة الجيش الإسرائيلي الذي لا يقهر. لكنه دخل في خلاف جذري مع القيادة السياسية المصرية لاحقاً، معتبراً أن "ثغرة الدفرسوار" وإدارة المفاوضات والانفراد بالحل عبر كامب ديفيد بددت المكاسب الاستراتيجية الكبرى للحرب.',
+                quote: '«لقد غيرت حرب أكتوبر حقائق الصراع في الشرق الأوسط، وأثبتت أن العرب يملكون القدرة على المبادرة، لكن السياسة لم تكن دائماً على مستوى ما حققه السلاح.»',
+                reference: 'كتاب: الطريق إلى رمضان (1975) / خريف الغضب'
+            },
+            {
+                id: 'azm_1973', name: 'صادق جلال العظم', country: 'سوريا', years: '1934–2016',
+                conflictId: 'october1973', conflictName: 'حرب أكتوبر 1973', year: '1973',
+                ideology: 'يساري', ideologyLabel: 'التيار اليساري والعلماني',
+                coreStance: 'اعتبر الحرب صدمة إيجابية أعادت التوازن النفسي، لكنه حذر من توظيفها لتكريس الاستبداد.',
+                analysis: 'بعد نقده اللاذع للبنية الفكرية العربية عقب 1967، رأى العظم أن حرب تشرين/أكتوبر مثلت خطوة مهمة في استعادة الثقة بالذات وكسر الجمود، لكنه حذر من الخطاب الاحتفالي المبالغ فيه الذي قد يُستخدم للتغطية على غياب الديمقراطية والحريات، مؤكداً أن التحرر الحقيقي يتطلب تحديث المجتمع علمياً وسياسياً.',
+                quote: '«إن حرب أكتوبر حققت زلزالاً داخل المجتمع الإسرائيلي، ولكن الخطر أن تتحول عندنا إلى مخدر يعفينا من استكمال مهمة التحديث الديمقراطي والعلمي.»',
+                reference: 'دراسات ومقالات في مجلة شؤون فلسطينية (1974)'
+            },
+            {
+                id: 'zurayk_1973', name: 'قسطنطين زريق', country: 'سوريا / لبنان', years: '1909–2000',
+                conflictId: 'october1973', conflictName: 'حرب أكتوبر 1973', year: '1973',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'النصر العسكري الجزئي لا يكتمل إلا بالنهضة العلمية والحضارية الشاملة.',
+                analysis: 'صاحب مصطلح "النكبة"، نظر إلى عبور 1973 كدليل على أن الأمة قادرة على النهوض متى ما أخذت بأسباب العلم والتخطيط الحديث. وشدد على أن معركة المصير طويلة الأمد، وأن الانتصار الدائم مرهون بتحويل المجتمعات العربية من مجتمعات استهلاكية تقليدية إلى مجتمعات منتجة للعلم والمعرفة.',
+                quote: '«إن ما تحقق في تشرين هو بداية الطريق لا نهايته؛ فالمعركة الحقيقية هي معركة التقدم العلمي وبناء الإنسان العربي القادر على مواجهة تحديات العصر.»',
+                reference: 'كتاب: نحن والتاريخ / محاضرات ما بعد تشرين (1974)'
+            },
+            {
+                id: 'hakim_1973', name: 'توفيق الحكيم', country: 'مصر', years: '1898–1987',
+                conflictId: 'october1973', conflictName: 'حرب أكتوبر 1973', year: '1973',
+                ideology: 'ليبرالي', ideologyLabel: 'التيار الليبرالي والواقعي',
+                coreStance: 'الاحتفاء بـ "عودة الروح" في العبور، ثم الدعوة إلى السلام وإنهاء استنزاف الحروب.',
+                analysis: 'كتب الحكيم بحماس عن عبور أكتوبر معتبراً إياه استعادة للروح المصرية بعد انكسار 1967، ثم أصدر كتابه الشهير "عودة الوعي" منتقداً حقبة الستينيات. وفي أواخر السبعينيات، أيد مبادرة السلام معتبراً أن مصر قدمت تضحيات جسيمة لعقود، وأن الوقت قد حان للتركيز على التنمية الداخلية والحياد الحضاري.',
+                quote: '«لقد عبرنا الهزيمة في أكتوبر، والآن علينا أن نعبر نحو البناء والسلام؛ فالحروب استنزفت طاقات أجيالنا وأخرت نهضتنا.»',
+                reference: 'كتاب: عودة الوعي (1974) / مقالات الأهرام (1978)'
+            },
+            {
+                id: 'zayyat_1973', name: 'لطيفة الزيات', country: 'مصر', years: '1923–1996',
+                conflictId: 'october1973', conflictName: 'حرب أكتوبر 1973', year: '1973',
+                ideology: 'يساري', ideologyLabel: 'التيار اليساري والعلماني',
+                coreStance: 'الاعتزاز بصمود الشعب في 1973، والرفض القاطع للتطبيع واتفاقية كامب ديفيد.',
+                analysis: 'انخرطت لطيفة الزيات في العمل الوطني والثقافي الداعم للمجهود الحربي، ورأت في أكتوبر ثمرة لصمود الشعب المصري وطلابه. لكنها وقفت في طليعة المثقفين المعارضين لاتفاقية كامب ديفيد والتطبيع الثقافي، معتبرة أن التسوية المنفردة عزلت مصر عن محيطها العربي وأهدرت الحقوق الفلسطينية.',
+                quote: '«إن السلام الحقيقي لا يُبنى على حساب الحقوق التاريخية للأمة، ولا يمكن للمثقف أن يقبل بتطبيع يطمس الذاكرة الوطنية.»',
+                reference: 'بيان لجنة الدفاع عن الثقافة القومية (1979)'
+            },
+            {
+                id: 'mahmoud_1973', name: 'د. مصطفى محمود', country: 'مصر', years: '1921–2009',
+                conflictId: 'october1973', conflictName: 'حرب أكتوبر 1973', year: '1973',
+                ideology: 'إسلامي', ideologyLabel: 'التيار الإسلامي',
+                coreStance: 'العبور انتصار للإرادة الإيمانية والعلمية معاً، وكسر لعقدة الهزيمة النفسية والحضارية.',
+                analysis: 'قرأ د. مصطفى محمود نصر أكتوبر 1973 من زاوية فلسفية وإيمانية، معتبراً أن العبور لم يكن مجرد عملية عسكرية لعبور قناة السويس وخط بارليف، بل كان عبوراً نفسياً وحضارياً من التخاذل والانقسام إلى التوكل على الله والأخذ بأسباب العلم والتخطيط الدقيق، مؤكداً أن اجتماع الإيمان والعلم هو سر تفوق الأمة.',
+                quote: '«لقد عبرنا في أكتوبر حاجز الخوف واليأس قبل أن نعبر القناة؛ وعندما اجتمع العلم والتخطيط مع الإيمان الصادق تحققت المعجزة.»',
+                reference: 'مقالات الأهرام / كتاب: على حافة الانتحار (1974)'
+            },
+            {
+                id: 'hamdan_1973', name: 'د. جمال حمدان', country: 'مصر', years: '1928–1993',
+                conflictId: 'october1973', conflictName: 'حرب أكتوبر 1973', year: '1973',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'أكتوبر أعادت للجيوبوليتيك العربي وزنه، وحطمت نظرية الأمن الإسرائيلي والحدود الآمنة.',
+                analysis: 'قدم عالم الجغرافيا والمفكر الاستراتيجي د. جمال حمدان قراءة جيوسياسية عميقة لحرب أكتوبر في كتابه "6 أكتوبر في الاستراتيجية العالمية"، موضحاً كيف أسقطت الحرب عقيدة "الحدود الآمنة" الإسرائيلية، وأثبتت أن التضامن العربي والعمق الجغرافي وسلاح النفط قادرون على تغيير موازين القوى العالمية.',
+                quote: '«إن حرب 6 أكتوبر لم تكن مجرد معركة محلية، بل كانت زلزالاً استراتيجياً أعاد رسم خريطة القوى وأثبت أن الجغرافيا العربية حين تتوحد تصنع التاريخ.»',
+                reference: 'كتاب: 6 أكتوبر في الاستراتيجية العالمية (1974)'
+            },
+            {
+                id: 'elmessiri_1973', name: 'د. عبد الوهاب المسيري', country: 'مصر', years: '1938–2008',
+                conflictId: 'october1973', conflictName: 'حرب أكتوبر 1973', year: '1973',
+                ideology: 'إسلامي', ideologyLabel: 'التيار الإسلامي',
+                coreStance: 'تعرية ضعف الكيان الصهيوني كـ "دولة وظيفية" تعتمد على الدعم الإمبريالي عند أول صدمة حقيقية.',
+                analysis: 'حلل د. عبد الوهاب المسيري حرب أكتوبر في سياق دراسته للظاهرة الصهيونية، مبيناً أن الحرب كشفت محدودية قدرة إسرائيل الذاتية وحاجتها الفورية للجسر الجوي الأمريكي للبقاء، مما يؤكد أطروحته حول كونها "دولة وظيفية" استيطانية لا تستمد قوتها من ذاتها بل من توظيفها لخدمة القوى الغربية.',
+                quote: '«لقد كشفت حرب أكتوبر حقيقة الكيان الصهيوني كجيب استيطاني وظيفي؛ فما إن اصطدم بإرادة قتالية عربية حقيقية حتى استنجد بمظلته الإمبريالية فوراً.»',
+                reference: 'دراسات في الظاهرة الصهيونية وموسوعة اليهود واليهودية والصهيونية'
+            },
+            {
+                id: 'jabri_1990', name: 'محمد عابد الجابري', country: 'المغرب', years: '1935–2010',
+                conflictId: 'gulf2_1990', conflictName: 'حرب الخليج الثانية (الكويت)', year: '1990',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'إدانة غزو الكويت ورفض التدخل العسكري الأجنبي معاً، والدعوة لمراجعة العقل السياسي العربي.',
+                analysis: 'اتخذ الجابري موقفاً نقدياً مزدوجاً؛ فأدان بوضوح احتلال دولة عربية ذات سيادة معتبراً ذلك ضربة قاصمة لفكرة التضامن العربي، وفي الوقت نفسه حذر من أن استدعاء الجيوش الأجنبية سيعيد المنطقة إلى عصر الوصاية والهيمنة الاستعمارية، داعياً إلى تجاوز الشعارات العاطفية وبناء عقلانية سياسية ديمقراطية.',
+                quote: '«لقد كشفت أزمة الخليج عن مأزق العقل السياسي العربي، حيث وقعنا بين مطرقة المغامرة غير المحسوبة وسندان الاستقواء بالخارج.»',
+                reference: 'مقالات في مجلة اليوم السابع / كتاب: وجهة نظر (1992)'
+            },
+            {
+                id: 'djait_1990', name: 'هشام جعيط', country: 'تونس', years: '1935–2021',
+                conflictId: 'gulf2_1990', conflictName: 'حرب الخليج الثانية (الكويت)', year: '1991',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'رفض الحملة العسكرية الغربية بقيادة واشنطن باعتبارها تستهدف تدمير قوة عربية صاعدة.',
+                analysis: 'رغم عدم تأييده لسياسات النظام العراقي الداخلية، اعتبر المؤرخ التونسي هشام جعيط أن الحرب التي قادتها الولايات المتحدة عام 1991 تجاوزت هدف تحرير الكويت إلى تدمير العراق كدولة ومجتمع وكسر أي إمكانية لنهوض عربي أو إسلامي مستقل، منتقداً صمت الغرب عن احتلال إسرائيل للأراضي العربية مقابل استنفاره في الخليج.',
+                quote: '«إن ما يجري في الخليج ليس دفاعاً عن القانون الدولي، بل هو حرب لإخضاع العالم العربي والإسلامي ومنع قيام أي قوة إقليمية مستقلة.»',
+                reference: 'كتاب: أزمة الثقافة الإسلامية (مقالات 1990–1991)'
+            },
+            {
+                id: 'munif_1990', name: 'عبد الرحمن منيف', country: 'السعودية / العراق', years: '1933–2004',
+                conflictId: 'gulf2_1990', conflictName: 'حرب الخليج الثانية (الكويت)', year: '1990',
+                ideology: 'يساري', ideologyLabel: 'التيار اليساري والعلماني',
+                coreStance: 'غزو الكويت كارثة قومية، لكن الجذر الحقيقي للأزمة هو الاستبداد وغياب الديمقراطية في المنطقة.',
+                analysis: 'صاحب خماسية "مدن الملح"، رأى في غزو الكويت طعنة في صميم العلاقات العربية ومقدمة لتدمير العراق والخليج معاً. وركز في تحليله على أن غياب المؤسسات الديمقراطية وتفرد الحكام بالقرار في العالم العربي هو السبب الجذري الذي سمح بوقوع هذه الكارثة وفشل المعارضة أو المجتمع المدني في منعها.',
+                quote: '«الكارثة الحقيقية أن القرارات المصيرية في وطننا تُتخذ في غرف مغلقة دون رقيب أو حسيب، ثم يدفع المواطن العربي الثمن دماً وخراباً.»',
+                reference: 'كتاب: العرب والدمقرطة / مقالات في جريدة الحياة (1990–1991)'
+            },
+            {
+                id: 'ajami_1990', name: 'فؤاد عجمي', country: 'لبنان / الولايات المتحدة', years: '1945–2014',
+                conflictId: 'gulf2_1990', conflictName: 'حرب الخليج الثانية (الكويت)', year: '1990',
+                ideology: 'ليبرالي', ideologyLabel: 'التيار الليبرالي والواقعي',
+                coreStance: 'اعتبر غزو الكويت نهاية لمرحلة القومية العروبية التقليدية، ودعا إلى واقعيات الدولة القطرية.',
+                analysis: 'رأى فؤاد عجمي في اجتياح الكويت إثباتاً لعدم مصداقية شعارات التضامن القومي في مواجهة المصالح والسلطة، ودافع عن حق الدول العربية الصغيرة في سيادتها واستقلالها ضمن النظام الدولي، منتقداً بشدة الخطاب القومي الراديكالي الذي برر أو تردد في إدانة الغزو.',
+                quote: '«لقد أجهز غزو الكويت على ما تبقى من أوهام القومية العروبية الشمولية، وأعاد الاعتبار لحدود الدولة الوطنية وسيادتها.»',
+                reference: 'كتاب: حلم العرب الكابوسي / مقالات في الشؤون الدولية'
+            },
+            {
+                id: 'ghalioun_1990', name: 'برهان غليون', country: 'سوريا / فرنسا', years: 'مواليد 1945',
+                conflictId: 'gulf2_1990', conflictName: 'حرب الخليج الثانية (الكويت)', year: '1990',
+                ideology: 'ليبرالي', ideologyLabel: 'التيار الليبرالي والواقعي',
+                coreStance: 'مأزق مزدوج بين عجز النظام العربي عن حل نزاعاته وارتهانه للخارج؛ والديمقراطية هي المخرج.',
+                analysis: 'حلل برهان غليون أزمة الخليج باعتبارها نتاج تفكك النظام الإقليمي العربي وعجزه عن بناء مؤسسات مشتركة لحل الخلافات الحدودية والاقتصادية، مما فتح الباب أمام التدخل الدولي. وأكد أن بناء أمن عربي حقيقي لا يتحقق إلا عبر الإصلاح السياسي والديمقراطي واحترام حقوق الإنسان.',
+                quote: '«حين تغيب المؤسسات الديمقراطية والآليات العربية لحل النزاعات، يصبح التدخل الأجنبي نتيجة حتمية لانسداد الأفق الداخلي.»',
+                reference: 'كتاب: اغتيال العقل / دراسات في المجتمع والدولة (1991)'
+            },
+            {
+                id: 'mahmoud_1990', name: 'د. مصطفى محمود', country: 'مصر', years: '1921–2009',
+                conflictId: 'gulf2_1990', conflictName: 'حرب الخليج الثانية (الكويت)', year: '1990',
+                ideology: 'إسلامي', ideologyLabel: 'التيار الإسلامي',
+                coreStance: 'إدانة الفتنة بين الأشقاء ورفض الاستقواء بالأجنبي الذي يرهن ثروات الأمة ومقدراتها.',
+                analysis: 'نظر د. مصطفى محمود إلى أزمة الخليج الثانية باعتبارها فتنة مدمرة استنزفت قوة المسلمين والعرب وفتحت أبواب المنطقة أمام النفوذ العسكري الأجنبي، مؤكداً أن حل الخلافات بين الأشقاء يجب أن يتم بالحوار والأخوة لا بالسلاح أو بالاستعانة بالقوى الخارجية التي لا تسعى إلا لمصالحها.',
+                quote: '«إنها مأساة كبرى أن يتقاتل الأشقاء وتُستدعى الجيوش الأجنبية إلى ديارنا، بينما المستفيد الوحيد هو من يتربص بوحدتنا وثرواتنا.»',
+                reference: 'مقالات وأحاديث متلفزة حول أزمة الخليج (1990–1991)'
+            },
+            {
+                id: 'hamdan_1990', name: 'د. جمال حمدان', country: 'مصر', years: '1928–1993',
+                conflictId: 'gulf2_1990', conflictName: 'حرب الخليج الثانية (الكويت)', year: '1990',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'تحذير جيوسياسي من تدمير العراق وكسر الجناح الشرقي للوطن العربي وتكريس الهيمنة الخارجية.',
+                analysis: 'في تحليلاته الاستراتيجية خلال أزمة الخليج، حذر جمال حمدان من أن تحويل الصراع إلى حرب شاملة تدمر العراق وتنهك دول الخليج يمثل إضعافاً خطيراً للعمق الاستراتيجي العربي، مشدداً على أن الحفاظ على التوازن الإقليمي ومنع التفرد الخارجي بالمنطقة يمثلان ضرورة حيوية للأمن القومي.',
+                quote: '«إن إضعاف العراق أو استنزاف الخليج يعني إضعافاً مباشراً للجسد العربي كله وفتحاً للثغرات أمام قوى الهيمنة الدولية.»',
+                reference: 'كتابات وتحليلات جيوسياسية متأخرة (1990–1991)'
+            },
+            {
+                id: 'said_2003', name: 'إدوارد سعيد', country: 'فلسطين / الولايات المتحدة', years: '1935–2003',
+                conflictId: 'iraq2003', conflictName: 'غزو العراق 2003', year: '2003',
+                ideology: 'يساري', ideologyLabel: 'التيار اليساري والعلماني',
+                coreStance: 'رفض قاطع للغزو الأمريكي ونقد للخطاب الإمبريالي، مع انتقاد متزامن للاستبداد المحلي.',
+                analysis: 'في مقالاته الأخيرة عام 2003، فكك إدوارد سعيد الخطاب الأمريكي الذي يبرر الحرب بذريعة "تحرير العراق ونشر الديمقراطية"، معتبراً إياه امتداداً لمشاريع الهيمنة الإمبريالية والاستشراق الحديث. وفي الوقت ذاته لم يبرئ ساحة الأنظمة الاستبدادية العربية، داعياً إلى مقاومة فكرية وسياسية مستقلة.',
+                quote: '«لا يمكن للديمقراطية الحقيقية أن تُحمَل على متن الدبابات الأجنبية، ولا يمكن تبرير احتلال بلد كامل باسم التحرير.»',
+                reference: 'مقالات في جريدة الأهرام ويكلي ومجلة لوموند ديبلوماتيك (2003)'
+            },
+            {
+                id: 'bishara_2003', name: 'عزمي بشارة', country: 'فلسطين', years: 'مواليد 1956',
+                conflictId: 'iraq2003', conflictName: 'غزو العراق 2003', year: '2003',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'الاحتلال يقوض فكرة المواطنة والدولة الوطنية ويفتح الباب لصراعات طائفية وإثنية.',
+                analysis: 'حذر عزمي بشارة منذ بدايات الغزو عام 2003 من أن إسقاط الدولة العراقية عبر قوة احتلال أجنبية سيؤدي إلى تفكيك الرابطة الوطنية وإعادة تعريف المجتمع العراقي على أسس طائفية ومذهبية، مؤكداً أن التحول الديمقراطي يتطلب نضالاً داخلياً ومجتمعاً مدنياً لا وصاية عسكرية.',
+                quote: '«حين تنهار الدولة الوطنية تحت وطأة الاحتلال، تتراجع فكرة المواطنة الجامعة وتتقدم الهويات الفرعية والطائفية.»',
+                reference: 'دراسات ومقالات حول العراق ومستقبل النظام العربي (2003–2005)'
+            },
+            {
+                id: 'makiya_2003', name: 'كنعان مكية', country: 'العراق', years: 'مواليد 1949',
+                conflictId: 'iraq2003', conflictName: 'غزو العراق 2003', year: '2003',
+                ideology: 'ليبرالي', ideologyLabel: 'التيار الليبرالي والواقعي',
+                coreStance: 'رأى في إسقاط النظام فرصة لإنهاء عقود من القمع الشمولي، رغم الجدل الحاد حول الثمن والنتائج.',
+                analysis: 'عُرف كنعان مكية بنقده المبكر والعميق لنظام حزب البعث في العراق (منذ كتابه "جمهورية الخوف")، وقد أيد التدخل العسكري لإسقاط النظام معتبراً أن الداخل العراقي لم يعد قادراً بمفرده على الإطاحة بنظام قمعي مسلح، وهو موقف أثار جدلاً واسعاً وسجالاً حاداً بين المثقفين العرب.',
+                quote: '«لقد كان إنهاء نظام الرعب والشمولية في العراق هدفاً ملحاً، غير أن بناء عراق تعددي ديمقراطي بعد ذلك ظل التحدي الأصعب.»',
+                reference: 'كتابات ومقابلات حول العراق ما بعد 2003'
+            },
+            {
+                id: 'mahmoud_2003', name: 'د. مصطفى محمود', country: 'مصر', years: '1921–2009',
+                conflictId: 'iraq2003', conflictName: 'غزو العراق 2003', year: '2003',
+                ideology: 'إسلامي', ideologyLabel: 'التيار الإسلامي',
+                coreStance: 'رفض الغزو الأجنبي للعراق والتحذير من إشعال الفتن المذهبية والطائفية لتقسيم المنطقة.',
+                analysis: 'أدان د. مصطفى محمود غزو العراق عام 2003 معتبراً إياه عدواناً سافراً يهدف إلى السيطرة على موارد المنطقة وإعادة تشكيلها وفق مصالح القوى الكبرى، وحذر من خطورة الانزلاق إلى صراعات طائفية أو مذهبية تفتت وحدة الشعوب الإسلامية وتبدد قوتها.',
+                quote: '«غزو العراق لم يكن بدافع نشر الحرية كما زعموا، بل هو حلقة في مسلسل إضعاف الأمة وتمزيق أوصالها وإشعال الفتن بين أبنائها.»',
+                reference: 'مقالات وأحاديث فكرية (2003)'
+            },
+            {
+                id: 'elmessiri_2003', name: 'د. عبد الوهاب المسيري', country: 'مصر', years: '1938–2008',
+                conflictId: 'iraq2003', conflictName: 'غزو العراق 2003', year: '2003',
+                ideology: 'إسلامي', ideologyLabel: 'التيار الإسلامي',
+                coreStance: 'الغزو تجسيد للامبريالية الغربية الجديدة وتفكيك متعمد للدولة المركزية العربية.',
+                analysis: 'اعتبر د. عبد الوهاب المسيري أن غزو العراق 2003 يمثل نموذجاً صارخاً للهيمنة الإمبريالية الأمريكية وتوظيف القوة العسكرية لإعادة هندسة المنطقة، محذراً من أن إضعاف أو تفكيك الدولة الوطنية المركزية في العالم العربي يخدم مشاريع الهيمنة والكيان الصهيوني ويترك المجتمعات نهباً للتشرذم.',
+                quote: '«ما جرى في العراق هو مشروع لإعادة تشكيل المنطقة بقوة السلاح وتفكيك الدولة المركزية حتى تصبح الكيانات الهشة عاجزة عن المقاومة.»',
+                reference: 'كتاب: العلمانية الجزئية والعلمانية الشاملة / مقالات 2003'
+            },
+            {
+                id: 'shafiq_1980', name: 'منير شفيق', country: 'فلسطين', years: 'مواليد 1938',
+                conflictId: 'gulf1_1980', conflictName: 'حرب الخليج الأولى (إيران-العراق)', year: '1982',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'الدعوة إلى وقف الحرب فوراً وتوجيه الطاقات نحو تحرير فلسطين ومواجهة المشروع الصهيوني.',
+                analysis: 'رأى منير شفيق أن استمرار الحرب العراقية الإيرانية يصب في مصلحة إسرائيل والولايات المتحدة عبر استنزاف قوى إقليمية كبرى وصرف الأنظار عن القضية الفلسطينية، داعياً إلى تغليب منطق التضامن الإسلامي والعروبي وحل النزاعات سلمياً.',
+                quote: '«كل طلقة تُطلق في حرب الخليج الأولى هي خصم من رصيد المواجهة الحقيقية مع العدو الصهيوني المتربص بالأمة جمعاء.»',
+                reference: 'دراسات في الفكر الاستراتيجي والمقاومة (الثمانينيات)'
+            },
+            {
+                id: 'murqus_1980', name: 'إلياس مرقص', country: 'سوريا', years: '1921–1991',
+                conflictId: 'gulf1_1980', conflictName: 'حرب الخليج الأولى (إيران-العراق)', year: '1984',
+                ideology: 'يساري', ideologyLabel: 'التيار اليساري والعلماني',
+                coreStance: 'نقد منطق الحروب الاستنزافية بين دول الجوار وربط التحرر الوطني بالديمقراطية.',
+                analysis: 'تناول إلياس مرقص إشكاليات الدولة والسلطة والسياسة في المشرق العربي، معتبراً أن الحروب الطويلة التي تفتقر إلى أفق تحرري ديمقراطي تؤدي إلى تعميق الاستبداد وتآكل الموارد الاقتصادية والاجتماعية للبلدان المتحاربة.',
+                quote: '«الحروب التي تطول دون مشروع تحرري ديمقراطي لا تنتج سوى مزيد من الخراب الداخلي وتكريس منطق القوة القاهرة.»',
+                reference: 'أعمال إلياس مرقص في نقد السياسة والتاريخ العربي'
+            },
+            {
+                id: 'turabi_1980', name: 'حسن الترابي', country: 'السودان', years: '1932–2016',
+                conflictId: 'gulf1_1980', conflictName: 'حرب الخليج الأولى (إيران-العراق)', year: '1983',
+                ideology: 'إسلامي', ideologyLabel: 'التيار الإسلامي',
+                coreStance: 'السعي للوساطة الإسلامية ورؤية الحرب كاستنزاف للأمة الإسلامية يخدم القوى الكبرى.',
+                analysis: 'شارك في جهود المساعي الحميدة والوساطة لإنهاء الحرب بين العراق وإيران، معتبراً أن الصدام المسلح بين بلدين مسلمين يمزق وحدة الصف الإسلامي ويُضعف قدرة العالم الإسلامي على الفعل المستقل في السياسة الدولية.',
+                quote: '«إن استمرار الاقتتال بين العراق وإيران استنزاف مروع لدماء المسلمين وطاقاتهم في معركة لا تخدم مصالح الأمة.»',
+                reference: 'مواقف ومبادرات الوساطة الإسلامية في الثمانينيات'
+            },
+            {
+                id: 'zurayk_1967', name: 'قسطنطين زريق', country: 'سوريا / لبنان', years: '1909–2000',
+                conflictId: 'naksa1967', conflictName: 'نكسة يونيو 1967', year: '1967',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'الهزيمة نتاج تخلف حضاري وبنيوي، والسبيل هو "النكسة" كحافز للتغيير الجذري لا لليأس.',
+                analysis: 'في كتابه "معنى النكسة مجدداً" عام 1967، دعا زريق العرب إلى مواجهة الحقيقة المرة بشجاعة دون اختلاق الأعذار، مؤكداً أن الهزيمة كشفت الفجوة الحضارية والعلمية مع العصر، وأن تجاوزها يتطلب ثورة حقيقية في العقل والتربية والمؤسسات.',
+                quote: '«لسنا نستطيع أن نغالب إسرائيل أو غيرها من الأمم المتقدمة ما دمنا متخلفين عنها في العلم والتنظيم والروح العملية.»',
+                reference: 'كتاب: معنى النكسة مجدداً (1967)'
+            },
+            {
+                id: 'azm_1967', name: 'صادق جلال العظم', country: 'سوريا', years: '1934–2016',
+                conflictId: 'naksa1967', conflictName: 'نكسة يونيو 1967', year: '1968',
+                ideology: 'يساري', ideologyLabel: 'التيار اليساري والعلماني',
+                coreStance: 'نقد جذري للذهنية الاتكالية والغيبيات وتقديم "النقد الذاتي" بعد الهزيمة.',
+                analysis: 'يُعد كتابه "النقد الذاتي بعد الهزيمة" (1968) من أبرز العلامات الفكرية بعد 1967؛ حيث هاجم بشدة النزعة التبريرية والاتكالية والخطاب البلاغي الذي يعلق الهزائم على المؤامرات الخارجية وحدها دون محاسبة الذات والأنظمة والبنى الثقافية.',
+                quote: '«إن النقد الذاتي الجريء والصريح هو الشرط الأول لأي نهضة حقيقية بعد الهزيمة، أما التبرير فإطالة لأمد المرض.»',
+                reference: 'كتاب: النقد الذاتي بعد الهزيمة (1968)'
+            },
+            {
+                id: 'laroui_1967', name: 'عبد الله العروي', country: 'المغرب', years: 'مواليد 1933',
+                conflictId: 'naksa1967', conflictName: 'نكسة يونيو 1967', year: '1967',
+                ideology: 'ليبرالي', ideologyLabel: 'التيار الليبرالي والواقعي',
+                coreStance: 'تشخيص أزمة "التاريخانية" وتأخر امتلاك شروط الحداثة والدولة العقلانية في الفكر العربي.',
+                analysis: 'في كتابه "الأيديولوجية العربية المعاصرة" (1967)، حلل العروي بنية الفكر العربي عبر ثلاث شخصيات رمزية (الشيخ، السياسي، الداعية)، معتبراً أن الإخفاقات السياسية والعسكرية ترتبط بتأخر استيعاب منطق التاريخانية والعقلانية الحديثة وبناء الدولة الوطنية الفاعلة.',
+                quote: '«لا يمكن كسب معارك العصر بأدوات فكرية وتنظيمية تنتمي إلى مراحل تاريخية لم تعد قادرة على الإجابة عن تحديات الواقع.»',
+                reference: 'كتاب: الأيديولوجية العربية المعاصرة (1967)'
+            },
+            {
+                id: 'hamdan_1967', name: 'د. جمال حمدان', country: 'مصر', years: '1928–1993',
+                conflictId: 'naksa1967', conflictName: 'نكسة يونيو 1967', year: '1967',
+                ideology: 'قومي', ideologyLabel: 'التيار القومي العروبي',
+                coreStance: 'قراءة جغرافية وتاريخية عميقة لصمود مصر واستمرار دورها المحوري رغم انكسار 1967.',
+                analysis: 'في مشروعه الموسوعي "شخصية مصر: دراسة في عبقرية المكان"، أبرز جمال حمدان أن مصر عبر تاريخها الطويل واجهت غزوات وصدمات كبرى لكنها ظلت محتفظة بهويتها ومركزيتها الجغرافية والحضارية، مؤكداً أن الانكسار العسكري في 1967 ظرف عابر لا يلغي ثوابت الجغرافيا والتاريخ.',
+                quote: '«مصر هي قلب العالم العربي وحلقة الوصل بين المشرق والمغرب، وقد خبرت المحن عبر العصور ولم تنكسر شخصيتها التاريخية قط.»',
+                reference: 'موسوعة: شخصية مصر — دراسة في عبقرية المكان'
+            },
+            {
+                id: 'khuri_1982', name: 'إلياس خوري', country: 'لبنان', years: '1948–2024',
+                conflictId: 'lebanon1975', conflictName: 'الحرب الأهلية اللبنانية', year: '1982',
+                ideology: 'يساري', ideologyLabel: 'التيار اليساري والعلماني',
+                coreStance: 'الدفاع عن التعددية وحرية بيروت ومقاومة المشروع الطائفي والاجتياح الإسرائيلي.',
+                analysis: 'وثّق إلياس خوري في رواياته ومقالاته مآسي الحرب الأهلية اللبنانية واجتياح بيروت عام 1982، منتقداً انحدار الصراع إلى خطاب طائفي مدمّر، ومؤكداً على ضرورة حماية العيش المشترك والحرية الثقافية والانحياز للذاكرة الإنسانية والقضية الفلسطينية.',
+                quote: '«بيروت التي كانت فضاءً للحرية والاختلاف دُمرت حين استُبيحت بالانقسام الداخلي والعدوان الخارجي معاً.»',
+                reference: 'كتابات ومقالات حول الحرب اللبنانية واجتياح بيروت (1982)'
+            },
+            {
+                id: 'tueni_1975', name: 'غسان تويني', country: 'لبنان', years: '1926–2012',
+                conflictId: 'lebanon1975', conflictName: 'الحرب الأهلية اللبنانية', year: '1976',
+                ideology: 'ليبرالي', ideologyLabel: 'التيار الليبرالي والواقعي',
+                coreStance: 'إنقاذ الدولة اللبنانية ومؤسساتها من الانهيار وصون صيغة التعايش الوطني.',
+                analysis: 'عبر افتتاحياته الشهيرة في جريدة "النهار" خلال الحرب الأهلية، دعا غسان تويني إلى تغليب منطق الدولة والقانون على منطق الميليشيات والسلاح، محذراً من أن تحول لبنان إلى ساحة لتصفية الحسابات الإقليمية سيدمر صيغته التعددية الفريدة.',
+                quote: '«الوطن لا يُبنى على أنقاض الدولة، ولا تستقيم الحرية حين يصبح السلاح بديلاً عن القانون والمؤسسات.»',
+                reference: 'افتتاحيات جريدة النهار اللبنانية (1975–1990)'
+            },
+            {
+                id: 'fadlallah_1982', name: 'محمد حسين فضل الله', country: 'لبنان', years: '1935–2010',
+                conflictId: 'lebanon1975', conflictName: 'الحرب الأهلية اللبنانية', year: '1982',
+                ideology: 'إسلامي', ideologyLabel: 'التيار الإسلامي',
+                coreStance: 'رفض الفتنة الداخلية والدعوة إلى الوحدة الإسلامية والوطنية ومقاومة الاحتلال الإسرائيلي.',
+                analysis: 'ركز محمد حسين فضل الله خلال سنوات الحرب والاجتياح الإسرائيلي عام 1982 على نبذ الاقتتال الطائفي الداخلي، والدعوة إلى الحوار الإسلامي المسيحي والوحدة الوطنية، معتبراً أن الاحتلال الإسرائيلي هو العدو المركزي الذي يجب أن تتوجه نحوه طاقات المقاومة.',
+                quote: '«علينا أن نحصّن الداخل بالوحدة والوعي حتى لا يتحول الخلاف السياسي أو المذهبي إلى فتنة تخدم أعداء الأمة.»',
+                reference: 'خطب ودروس ومحاضرات في بيروت (الثمانينيات)'
+            }
+        ];
+
+        // ==========================================
+        // 2. حالة التطبيق والمتغيرات التفاعلية
+        // ==========================================
+        let state = {
+            selectedConflict: 'all',
+            selectedIdeology: 'all',
+            searchQuery: '',
+            compareList: [],
+            activeDetailId: null
+        };
+
+        const IDEOLOGY_STYLES = {
+            'قومي': { badgeClass: 'bg-amber-500/15 text-amberGlow border border-amber-500/30', dotClass: 'bg-amberGlow' },
+            'يساري': { badgeClass: 'bg-rose-500/15 text-crimsonSoft border border-rose-500/30', dotClass: 'bg-crimsonSoft' },
+            'ليبرالي': { badgeClass: 'bg-sky-500/15 text-skyGlow border border-sky-500/30', dotClass: 'bg-skyGlow' },
+            'إسلامي': { badgeClass: 'bg-emerald-500/15 text-emeraldGlow border border-emerald-500/30', dotClass: 'bg-emeraldGlow' }
+        };
+
+        // ==========================================
+        // 3. تهيئة الواجهة وعرض البيانات
+        // ==========================================
+        function initApp() {
+            document.getElementById('statConflicts').textContent = CONFLICTS_META.length - 1;
+            document.getElementById('statThinkers').textContent = THINKERS_DATA.length;
+            renderConflictTabs();
+            applyFilters();
+            updateCompareUI();
+        }
+
+        function renderConflictTabs() {
+            const container = document.getElementById('conflictTabs');
+            container.innerHTML = '';
+
+            CONFLICTS_META.forEach(conflict => {
+                const isActive = state.selectedConflict === conflict.id;
+                const count = conflict.id === 'all'
+                    ? THINKERS_DATA.length
+                    : THINKERS_DATA.filter(t => t.conflictId === conflict.id).length;
+
+                const btn = document.createElement('button');
+                btn.onclick = () => window.selectConflict(conflict.id);
+                btn.className = `shrink-0 inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all border ${
+                    isActive
+                        ? 'bg-crimson text-white border-crimson shadow-md shadow-crimson/25'
+                        : 'bg-carbon text-zinc-300 border-zinc-800 hover:border-zinc-600 hover:text-white'
+                }`;
+                btn.innerHTML = `
+                    <span>${conflict.label}</span>
+                    <span class="px-1.5 py-0.5 rounded-md text-[11px] ${
+                        isActive ? 'bg-black/25 text-white' : 'bg-surface text-zinc-400'
+                    }">${count}</span>
+                `;
+                container.appendChild(btn);
+            });
+        }
+
+        window.selectConflict = function(conflictId) {
+            state.selectedConflict = conflictId;
+            renderConflictTabs();
+            renderContextBanner();
+            window.applyFilters();
+        };
+
+        function renderContextBanner() {
+            const bannerSection = document.getElementById('contextBannerSection');
+            const meta = CONFLICTS_META.find(c => c.id === state.selectedConflict);
+
+            if (!meta || meta.id === 'all') {
+                bannerSection.classList.add('hidden');
+                return;
+            }
+
+            bannerSection.classList.remove('hidden');
+            document.getElementById('bannerYearBadge').textContent = meta.year;
+            document.getElementById('bannerTitle').textContent = meta.label;
+            document.getElementById('bannerSummary').textContent = meta.summary;
+            document.getElementById('bannerDivide').textContent = meta.divide;
+        }
+
+        window.clearSearch = function() {
+            const input = document.getElementById('searchInput');
+            input.value = '';
+            state.searchQuery = '';
+            document.getElementById('clearSearchBtn').classList.add('hidden');
+            window.applyFilters();
+        };
+
+        window.resetAllFilters = function() {
+            state.selectedConflict = 'all';
+            state.selectedIdeology = 'all';
+            state.searchQuery = '';
+            document.getElementById('searchInput').value = '';
+            document.getElementById('ideologyFilter').value = 'all';
+            document.getElementById('clearSearchBtn').classList.add('hidden');
+            renderConflictTabs();
+            renderContextBanner();
+            window.applyFilters();
+        };
+
+        window.applyFilters = function() {
+            const searchVal = document.getElementById('searchInput').value.trim();
+            state.searchQuery = searchVal;
+            state.selectedIdeology = document.getElementById('ideologyFilter').value;
+
+            const clearBtn = document.getElementById('clearSearchBtn');
+            clearBtn.classList.toggle('hidden', searchVal.length === 0);
+
+            const normalizedQuery = searchVal.toLowerCase();
+            const filtered = THINKERS_DATA.filter(item => {
+                const matchConflict = state.selectedConflict === 'all' || item.conflictId === state.selectedConflict;
+                const matchIdeology = state.selectedIdeology === 'all' || item.ideology === state.selectedIdeology;
+                const matchQuery = !normalizedQuery || (
+                    item.name.toLowerCase().includes(normalizedQuery) ||
+                    item.country.toLowerCase().includes(normalizedQuery) ||
+                    item.conflictName.toLowerCase().includes(normalizedQuery) ||
+                    item.coreStance.toLowerCase().includes(normalizedQuery) ||
+                    item.analysis.toLowerCase().includes(normalizedQuery) ||
+                    item.quote.toLowerCase().includes(normalizedQuery) ||
+                    item.reference.toLowerCase().includes(normalizedQuery)
+                );
+                return matchConflict && matchIdeology && matchQuery;
+            });
+
+            document.getElementById('resultsCounter').textContent = `عرض ${filtered.length} موقفاً`;
+            renderThinkersGrid(filtered);
+        };
+
+        function renderThinkersGrid(items) {
+            const grid = document.getElementById('thinkersGrid');
+            const emptyState = document.getElementById('emptyState');
+
+            if (items.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = '';
+
+            items.forEach(item => {
+                const style = IDEOLOGY_STYLES[item.ideology] || {
+                    badgeClass: 'bg-zinc-800 text-zinc-300 border border-zinc-700',
+                    dotClass: 'bg-zinc-400'
+                };
+                const isCompared = state.compareList.includes(item.id);
+
+                const card = document.createElement('article');
+                card.className = 'bg-surface rounded-2xl border border-zinc-800/90 p-5 flex flex-col justify-between card-hover shadow-lg';
+
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-bold text-crimsonSoft bg-crimson/10 border border-crimson/25 px-2.5 py-1 rounded-lg">
+                                ${item.conflictName} • ${item.year}
+                            </span>
+                            <span class="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-lg ${style.badgeClass}">
+                                <span class="w-1.5 h-1.5 rounded-full ${style.dotClass}"></span>
+                                ${item.ideologyLabel}
+                            </span>
+                        </div>
+
+                        <div class="mb-3">
+                            <h3 class="font-amiri text-2xl font-bold text-white leading-snug">${item.name}</h3>
+                            <p class="text-xs text-zinc-400 mt-0.5">${item.country} (${item.years})</p>
+                        </div>
+
+                        <p class="text-sm font-bold text-zinc-100 leading-relaxed mb-3 bg-carbon/90 p-3 rounded-xl border border-zinc-800">
+                            ${item.coreStance}
+                        </p>
+
+                        <blockquote class="font-amiri text-base text-zinc-300 italic border-r-2 border-amberGlow/80 pr-3 mb-4 line-clamp-2">
+                            ${item.quote}
+                        </blockquote>
+                    </div>
+
+                    <div class="pt-3 border-t border-zinc-800/80 flex items-center justify-between gap-2">
+                        <button onclick="openDetailModal('${item.id}')" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-white hover:text-crimsonSoft transition-colors">
+                            <span>قراءة التحليل الكامل</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                            </svg>
+                        </button>
+
+                        <button onclick="toggleCompare('${item.id}')" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-bold transition-all border ${
+                            isCompared
+                                ? 'bg-crimson text-white border-crimson shadow-sm shadow-crimson/30'
+                                : 'bg-carbon text-zinc-300 border-zinc-700/80 hover:border-crimson hover:text-white'
+                        }">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                ${isCompared
+                                    ? '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>'
+                                    : '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path>'
+                                }
+                            </svg>
+                            <span>${isCompared ? 'في المقارنة' : 'قارن'}</span>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // ==========================================
+        // 4. نافذة التفاصيل الكاملة (Detail Modal)
+        // ==========================================
+        window.openDetailModal = function(id) {
+            const item = THINKERS_DATA.find(t => t.id === id);
+            if (!item) return;
+
+            state.activeDetailId = id;
+            const style = IDEOLOGY_STYLES[item.ideology] || { badgeClass: 'bg-zinc-800 text-zinc-300' };
+
+            document.getElementById('modalConflictBadge').textContent = `${item.conflictName} (${item.year})`;
+            const ideologyBadge = document.getElementById('modalIdeologyBadge');
+            ideologyBadge.textContent = item.ideologyLabel;
+            ideologyBadge.className = `px-2.5 py-1 rounded-lg text-xs font-bold ${style.badgeClass}`;
+
+            document.getElementById('modalThinkerName').textContent = item.name;
+            document.getElementById('modalThinkerMeta').textContent = `${item.country} • ${item.years}`;
+            document.getElementById('modalCoreStance').textContent = item.coreStance;
+            document.getElementById('modalFullAnalysis').textContent = item.analysis;
+            document.getElementById('modalQuote').textContent = item.quote;
+            document.getElementById('modalReference').textContent = item.reference;
+            document.getElementById('copyBtnText').textContent = 'نسخ الاقتباس';
+
+            document.getElementById('detailModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        };
+
+        window.closeDetailModal = function() {
+            document.getElementById('detailModal').classList.add('hidden');
+            document.body.style.overflow = '';
+            state.activeDetailId = null;
+        };
+
+        window.copyCurrentQuote = function() {
+            const item = THINKERS_DATA.find(t => t.id === state.activeDetailId);
+            if (!item) return;
+
+            const textToCopy = `${item.quote}\n— ${item.name} (${item.conflictName}، المرجع: ${item.reference})`;
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                document.getElementById('copyBtnText').textContent = 'تم النسخ ✓';
+                showToast('تم نسخ الاقتباس والمصدر إلى الحافظة');
+                setTimeout(() => {
+                    const btnText = document.getElementById('copyBtnText');
+                    if (btnText) btnText.textContent = 'نسخ الاقتباس';
+                }, 2000);
+            }).catch(() => {
+                showToast('تعذر النسخ التلقائي، يمكنك تحديد النص يدوياً');
+            });
+        };
+
+        // ==========================================
+        // 5. أداة مقارنة المواقف (Comparison Tool)
+        // ==========================================
+        window.toggleCompare = function(id) {
+            const index = state.compareList.indexOf(id);
+            if (index > -1) {
+                state.compareList.splice(index, 1);
+                showToast('تمت إزالة الموقف من قائمة المقارنة');
+            } else {
+                if (state.compareList.length >= 3) {
+                    showToast('يمكنك مقارنة 3 مواقف كحد أقصى في الوقت نفسه');
+                    return;
+                }
+                state.compareList.push(id);
+                showToast('تمت إضافة الموقف إلى قائمة المقارنة');
+            }
+
+            updateCompareUI();
+            window.applyFilters();
+        };
+
+        window.clearCompare = function() {
+            state.compareList = [];
+            updateCompareUI();
+            window.applyFilters();
+            if (!document.getElementById('compareModal').classList.contains('hidden')) {
+                renderCompareModalContent();
+            }
+        };
+
+        function updateCompareUI() {
+            const count = state.compareList.length;
+            document.getElementById('compareCountBadge').textContent = count;
+        }
+
+        window.openCompareModal = function() {
+            renderCompareModalContent();
+            document.getElementById('compareModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        };
+
+        window.closeCompareModal = function() {
+            document.getElementById('compareModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        };
+
+        function renderCompareModalContent() {
+            const container = document.getElementById('compareContent');
+            const selectedItems = state.compareList
+                .map(id => THINKERS_DATA.find(t => t.id === id))
+                .filter(Boolean);
+
+            if (selectedItems.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-10">
+                        <p class="text-zinc-300 font-bold mb-2">لم تختر أي مواقف للمقارنة بعد</p>
+                        <p class="text-xs text-zinc-500 mb-5">اضغط على زر "قارن" في أي بطاقة مفكر لإضافته هنا (حتى 3 مفكرين).</p>
+                        <button onclick="closeCompareModal()" class="px-4 py-2 rounded-xl bg-crimson text-white text-xs font-bold hover:bg-rose-600 transition-colors">العودة إلى الأرشيف</button>
+                    </div>
+                `;
+                return;
+            }
+
+            const colsClass = selectedItems.length === 1
+                ? 'grid-cols-1 max-w-xl mx-auto'
+                : selectedItems.length === 2
+                    ? 'grid-cols-1 md:grid-cols-2'
+                    : 'grid-cols-1 md:grid-cols-3';
+
+            container.innerHTML = `
+                <div class="grid ${colsClass} gap-5">
+                    ${selectedItems.map(item => {
+                        const style = IDEOLOGY_STYLES[item.ideology] || { badgeClass: 'bg-zinc-800 text-zinc-300' };
+                        return `
+                            <div class="bg-carbon rounded-2xl border border-zinc-800 p-5 flex flex-col justify-between space-y-4 shadow-md">
+                                <div class="space-y-3">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="text-xs font-bold px-2.5 py-1 rounded-lg ${style.badgeClass}">${item.ideologyLabel}</span>
+                                        <button onclick="toggleCompare('${item.id}'); renderCompareModalContent();" class="text-xs text-zinc-500 hover:text-crimsonSoft font-bold">إزالة</button>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-amiri text-xl font-bold text-white">${item.name}</h4>
+                                        <p class="text-xs text-crimsonSoft font-bold mt-0.5">${item.conflictName} (${item.year})</p>
+                                    </div>
+                                    <div class="bg-surface p-3 rounded-xl border border-zinc-800 text-xs font-bold text-zinc-100 leading-relaxed">
+                                        ${item.coreStance}
+                                    </div>
+                                    <p class="text-xs text-zinc-300 leading-relaxed">
+                                        ${item.analysis}
+                                    </p>
+                                    <blockquote class="font-amiri text-base text-zinc-200 italic border-r-2 border-amberGlow pr-3 pt-1">
+                                        ${item.quote}
+                                    </blockquote>
+                                </div>
+                                <div class="pt-2 border-t border-zinc-800 text-[11px] text-zinc-500">
+                                    المرجع: ${item.reference}
+                                </div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            `;
+        }
+
+        // ==========================================
+        // 6. تواصل مع المطور + لوحة المطور + مقالات المطور (Firebase)
+        // ==========================================
+        window.openContactModal = function() {
+            document.getElementById('contactModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            subscribePublicMessages();
+        };
+
+        window.closeContactModal = function() {
+            document.getElementById('contactModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        };
+
+        window.sendMessageToDeveloper = async function(e) {
+            e.preventDefault();
+            const sender = document.getElementById('senderNameInput').value.trim();
+            const message = document.getElementById('senderMessageInput').value.trim();
+            if (!sender || !message) return;
+
+            try {
+                await addDoc(collection(db, "developer_messages"), {
+                    sender,
+                    message,
+                    reply: "",
+                    createdAt: serverTimestamp()
+                });
+                document.getElementById('senderNameInput').value = "";
+                document.getElementById('senderMessageInput').value = "";
+                showToast("تم إرسال رسالتك إلى المطور AHMED WAEL SAAD");
+            } catch (err) {
+                showToast("تعذر إرسال الرسالة، تحقق من إعدادات قاعدة البيانات");
+            }
+        };
+
+        function subscribePublicMessages() {
+            if (messagesUnsub) messagesUnsub();
+            const q = query(collection(db, "developer_messages"), orderBy("createdAt", "desc"));
+            messagesUnsub = onSnapshot(q, (snap) => {
+                const feed = document.getElementById('publicMessagesFeed');
+                if (snap.empty) {
+                    feed.innerHTML = `<p class="text-xs text-zinc-500">لا توجد رسائل مسجلة بعد.</p>`;
+                    return;
+                }
+                feed.innerHTML = snap.docs.map(d => {
+                    const data = d.data();
+                    return `
+                        <div class="bg-carbon p-3.5 rounded-xl border border-zinc-800 space-y-2 text-xs">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-white">${escapeHtml(data.sender || 'زائر')}</span>
+                                <span class="text-[11px] text-zinc-500">${data.reply ? 'تم الرد ✓' : 'بانتظار الرد'}</span>
+                            </div>
+                            <p class="text-zinc-300 leading-relaxed">${escapeHtml(data.message || '')}</p>
+                            ${data.reply ? `
+                                <div class="bg-emerald-950/35 border-r-2 border-emeraldGlow p-2.5 rounded-lg text-emerald-200">
+                                    <span class="font-bold text-emeraldGlow block mb-0.5">رد المطور (AHMED WAEL SAAD):</span>
+                                    ${escapeHtml(data.reply)}
+                                </div>
+                            ` : ''}
+                        </div>
+                    `;
+                }).join('');
+            }, () => {
+                document.getElementById('publicMessagesFeed').innerHTML = `<p class="text-xs text-zinc-500">تعذر قراءة الرسائل حالياً.</p>`;
+            });
+        }
+
+        window.openAuthModal = function(target) {
+            pendingAuthTarget = target;
+            document.getElementById('authModalTitle').textContent =
+                target === 'admin' ? 'دخول لوحة المطور (كلمة السر)' : 'دخول قسم مقالات المطور (كلمة السر)';
+            document.getElementById('devPasswordInput').value = "";
+            document.getElementById('authModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            setTimeout(() => document.getElementById('devPasswordInput').focus(), 50);
+        };
+
+        window.closeAuthModal = function() {
+            document.getElementById('authModal').classList.add('hidden');
+            document.body.style.overflow = '';
+            pendingAuthTarget = null;
+        };
+
+        window.verifyDeveloperPassword = function(e) {
+            e.preventDefault();
+            const pass = document.getElementById('devPasswordInput').value.trim();
+            if (pass !== DEV_PASSCODE) {
+                showToast("كلمة السر غير صحيحة");
+                return;
+            }
+            const target = pendingAuthTarget;
+            window.closeAuthModal();
+
+            if (target === 'admin') {
+                document.getElementById('developerDashboardSection').classList.remove('hidden');
+                subscribeAdminMessages();
+                document.getElementById('developerDashboardSection').scrollIntoView({ behavior: 'smooth' });
+                showToast("تم فتح لوحة المطور");
+            } else if (target === 'articles') {
+                document.getElementById('developerArticlesSection').classList.remove('hidden');
+                subscribeDeveloperArticles();
+                document.getElementById('developerArticlesSection').scrollIntoView({ behavior: 'smooth' });
+                showToast("تم فتح قسم مقالات المطور");
+            }
+        };
+
+        function subscribeAdminMessages() {
+            const q = query(collection(db, "developer_messages"), orderBy("createdAt", "desc"));
+            onSnapshot(q, (snap) => {
+                const container = document.getElementById('adminMessagesList');
+                if (snap.empty) {
+                    container.innerHTML = `<p class="text-xs text-zinc-400">لا توجد رسائل واردة حتى الآن.</p>`;
+                    return;
+                }
+                container.innerHTML = snap.docs.map(d => {
+                    const data = d.data();
+                    return `
+                        <div class="bg-carbon p-4 rounded-2xl border border-zinc-800 space-y-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-sm font-bold text-white">${escapeHtml(data.sender || 'زائر')}</span>
+                                <button onclick="deleteDeveloperMessage('${d.id}')" class="text-xs text-crimsonSoft hover:underline font-bold">حذف</button>
+                            </div>
+                            <p class="text-sm text-zinc-300 bg-surface p-3 rounded-xl border border-zinc-800/80">${escapeHtml(data.message || '')}</p>
+                            <div class="flex flex-col sm:flex-row gap-2">
+                                <input type="text" id="replyInput_${d.id}" value="${escapeAttr(data.reply || '')}" placeholder="اكتب رد المطور هنا..."
+                                    class="flex-1 px-3.5 py-2 rounded-xl bg-surface border border-zinc-700 text-white text-xs focus:outline-none focus:border-skyGlow">
+                                <button onclick="saveDeveloperReply('${d.id}')" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold transition-colors shrink-0">
+                                    حفظ الرد
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            });
+        }
+
+        window.saveDeveloperReply = async function(docId) {
+            const input = document.getElementById(`replyInput_${docId}`);
+            if (!input) return;
+            const reply = input.value.trim();
+            try {
+                await updateDoc(doc(db, "developer_messages", docId), { reply });
+                showToast("تم حفظ الرد في قاعدة البيانات");
+            } catch (_) {
+                showToast("تعذر حفظ الرد");
+            }
+        };
+
+        window.deleteDeveloperMessage = async function(docId) {
+            try {
+                await deleteDoc(doc(db, "developer_messages", docId));
+                showToast("تم حذف الرسالة");
+            } catch (_) {
+                showToast("تعذر حذف الرسالة");
+            }
+        };
+
+        window.publishDeveloperArticle = async function(e) {
+            e.preventDefault();
+            const title = document.getElementById('articleTitleInput').value.trim();
+            const tag = document.getElementById('articleTagInput').value.trim() || "مقالات المطور";
+            const body = document.getElementById('articleBodyInput').value.trim();
+            if (!title || !body) return;
+
+            try {
+                await addDoc(collection(db, "developer_articles"), {
+                    title,
+                    tag,
+                    body,
+                    author: "AHMED WAEL SAAD",
+                    createdAt: serverTimestamp()
+                });
+                document.getElementById('articleTitleInput').value = "";
+                document.getElementById('articleTagInput').value = "";
+                document.getElementById('articleBodyInput').value = "";
+                showToast("تم نشر المقال بنجاح");
+            } catch (_) {
+                showToast("تعذر نشر المقال");
+            }
+        };
+
+        function subscribeDeveloperArticles() {
+            if (articlesUnsub) articlesUnsub();
+            const q = query(collection(db, "developer_articles"), orderBy("createdAt", "desc"));
+            articlesUnsub = onSnapshot(q, (snap) => {
+                const container = document.getElementById('articlesListContainer');
+                if (snap.empty) {
+                    container.innerHTML = `<p class="text-xs text-zinc-400">لا توجد مقالات منشورة في قاعدة البيانات بعد.</p>`;
+                    return;
+                }
+                container.innerHTML = snap.docs.map(d => {
+                    const data = d.data();
+                    return `
+                        <article class="bg-carbon p-5 rounded-2xl border border-zinc-800 space-y-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-xs font-bold px-2.5 py-0.5 rounded-md bg-emerald-500/15 text-emeraldGlow border border-emerald-500/30">${escapeHtml(data.tag || 'مقال')}</span>
+                                <span class="text-[11px] text-zinc-500">${escapeHtml(data.author || 'AHMED WAEL SAAD')}</span>
+                            </div>
+                            <h5 class="font-amiri text-xl font-bold text-white">${escapeHtml(data.title || '')}</h5>
+                            <p class="text-sm text-zinc-300 leading-relaxed whitespace-pre-line">${escapeHtml(data.body || '')}</p>
+                        </article>
+                    `;
+                }).join('');
+            });
+        }
+
+        window.closeArticlesSection = function() {
+            document.getElementById('developerArticlesSection').classList.add('hidden');
+        };
+
+        window.closeDashboardSection = function() {
+            document.getElementById('developerDashboardSection').classList.add('hidden');
+        };
+
+        // ==========================================
+        // 7. أدوات مساعدة وإغلاق النوافذ
+        // ==========================================
+        function escapeHtml(str) {
+            return String(str).replace(/[&<>"']/g, m => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[m]));
+        }
+
+        function escapeAttr(str) {
+            return String(str).replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        }
+
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toastMsg');
+            toast.textContent = message;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2400);
+        }
+
+        ['detailModal', 'compareModal', 'contactModal', 'authModal'].forEach(id => {
+            document.getElementById(id).addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.add('hidden');
+                    document.body.style.overflow = '';
+                }
+            });
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                ['detailModal', 'compareModal', 'contactModal', 'authModal'].forEach(id => {
+                    document.getElementById(id).classList.add('hidden');
+                });
+                document.body.style.overflow = '';
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+</html>
